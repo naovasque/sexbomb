@@ -1,4 +1,4 @@
-# Phantom Whirlpool - Minesweeper
+# Sexbomb - Minesweeper Clone
 
 This project contains a React implementation of the classic Minesweeper game, designed for easy integration into other projects (like Next.js apps).
 

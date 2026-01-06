@@ -14,7 +14,7 @@ const App = () => {
             minHeight: '100vh',
             background: '#111'
         }}>
-            <h2>Minesweeper: Social App Theme</h2>
+            <h2>Sexbomb</h2>
             <Minesweeper />
         </div>
     );
