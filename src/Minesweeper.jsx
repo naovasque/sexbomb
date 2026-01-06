@@ -126,7 +126,10 @@ const Minesweeper = () => {
         };
 
         if (newGrid[y][x].isMine) {
-            newGrid[y][x].isOpen = true;
+            // Reveal all mines
+            newGrid.forEach(row => row.forEach(c => {
+                if (c.isMine) c.isOpen = true;
+            }));
             setGameState('lost');
             setLastExploded({ x, y });
         } else {

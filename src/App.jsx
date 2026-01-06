@@ -1,10 +1,7 @@
-import React, { useState } from 'react';
+import React from 'react';
 import Minesweeper from './Minesweeper';
-import BrutalistMinesweeper from './BrutalistMinesweeper';
 
 const App = () => {
-    const [mode, setMode] = useState('social'); // social, brutalist
-
     return (
         <div style={{
             display: 'flex',
@@ -17,24 +14,8 @@ const App = () => {
             minHeight: '100vh',
             background: '#111'
         }}>
-            <div style={{ display: 'flex', gap: '10px' }}>
-                <button
-                    onClick={() => setMode('social')}
-                    style={{ padding: '10px 20px', cursor: 'pointer', fontWeight: 'bold' }}
-                >
-                    Social App Theme
-                </button>
-                <button
-                    onClick={() => setMode('brutalist')}
-                    style={{ padding: '10px 20px', cursor: 'pointer', fontWeight: 'bold' }}
-                >
-                    Brutalist Theme
-                </button>
-            </div>
-
-            <h2>Preview: {mode === 'social' ? 'Social App' : 'Brutalist'}</h2>
-
-            {mode === 'social' ? <Minesweeper /> : <BrutalistMinesweeper />}
+            <h2>Minesweeper: Social App Theme</h2>
+            <Minesweeper />
         </div>
     );
 };
